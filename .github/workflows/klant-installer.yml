@@ -16,7 +16,10 @@ name: Client installer
 #   gg-app/scripts/bron-naar-releases.sh <klant>   (in klarifai-chat; --alle for every client)
 # The environment klant-installer holds that key and the update key, for main
 # only, and asks Romano's approval: once for the three builds, and once more
-# for the job that makes latest.json.
+# for the job that makes latest.json. It also holds the master key
+# (KLARIFAI_PAKKET_HOOFDSLEUTEL): a client with "toegangscode" in its klant.json
+# gets its package sealed with it, so these public installers hold no readable
+# agent team, prompt or learnbook (gg-app/scripts/pakket.mjs in klarifai-chat).
 #
 # No job holds both the keys and write access to this repo, where the
 # installers and latest.json live. Reading a draft needs write access, so the
@@ -183,6 +186,17 @@ jobs:
           tar -xzf bron.tar.gz
           rm -f bron.tar.gz
 
+      # Before the long build: a client with an access code can't be sealed
+      # without the master key. With the runner's own Node: nothing is set up yet.
+      - name: Master key present, for a client with an access code
+        shell: bash
+        env:
+          KLANT: ${{ matrix.klant }}
+          KLARIFAI_PAKKET_HOOFDSLEUTEL: ${{ secrets.KLARIFAI_PAKKET_HOOFDSLEUTEL }}
+        run: |
+          set -euo pipefail
+          node gg-app/scripts/build-klant.mjs --sleutel "$KLANT"
+
       # pnpm version comes from package.json's packageManager field.
       - uses: pnpm/action-setup@v6
 
@@ -248,7 +262,8 @@ jobs:
         run: bash gg-app/scripts/sign-nested-macos.sh - gg-app/src-tauri/binaries gg-app/src-tauri/sidecar
 
       # Only this step sees the update key. Tauri signs each installer with it
-      # and writes the signature next to it (<installer>.sig).
+      # and writes the signature next to it (<installer>.sig). And the master
+      # key: build-klant.mjs seals the package of a client with an access code.
       - name: Build the client installers (with update signatures)
         shell: bash
         env:
@@ -257,6 +272,7 @@ jobs:
           BUNDLE: ${{ matrix.bundle }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          KLARIFAI_PAKKET_HOOFDSLEUTEL: ${{ secrets.KLARIFAI_PAKKET_HOOFDSLEUTEL }}
           # macOS: "-" signs ad hoc; without an Apple ID there is no notarization.
           APPLE_SIGNING_IDENTITY: ${{ matrix.os == 'macos' && '-' || '' }}
         run: |
