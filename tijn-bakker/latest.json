@@ -1,29 +1,29 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1NDcHM5MjNIdEZGdVRwN2JOdWlUQUJuNG5rWFE4a1BUWXhiWXNIZU9UNlpRWEhycHlab0NaaTFhVXJBZmN4NDhtYWl3T0NXN0xJeGRXSHZtSDMrN3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA4MDc0CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNgptcmlCQzdTZWVLQTdYdnlFZVJnMXVIR1VjRnF3aDBHSjdCUjl6dHFNM1JUbVVqVlYrV1g2Y2ZEWjNVQmdyU2tmZFA3UU5rcEkzVnhmTlhqM1ArSTZCZz09Cg==",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.16/Klarifai-Academy_0.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2VnTDdtK2NUdUNPQWR2Q2JqdWVNNVFQVVVibUFhMWJ2dkd3T1Z2RjRpMnpOU1JCNUExOHM1SFArRW1DM25wbmdlakx3Y2xHVHRjRnd1YXZDZXlpUkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzNzg3CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNwpMWlZvNmdZMk1QWmZDREkreTdIR2hBaXpLdjN5QWs0UU9IRXlPeFUvVCtlZW94UEZueC9tT2s5NGJIMW1UdC9icUpvUllHZFVpSHQ1aWtNWU84U1ZDQT09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.17/Klarifai-Academy_0.1.17_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1NDcHM5MjNIdEZGdVRwN2JOdWlUQUJuNG5rWFE4a1BUWXhiWXNIZU9UNlpRWEhycHlab0NaaTFhVXJBZmN4NDhtYWl3T0NXN0xJeGRXSHZtSDMrN3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA4MDc0CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNgptcmlCQzdTZWVLQTdYdnlFZVJnMXVIR1VjRnF3aDBHSjdCUjl6dHFNM1JUbVVqVlYrV1g2Y2ZEWjNVQmdyU2tmZFA3UU5rcEkzVnhmTlhqM1ArSTZCZz09Cg==",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.16/Klarifai-Academy_0.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2VnTDdtK2NUdUNPQWR2Q2JqdWVNNVFQVVVibUFhMWJ2dkd3T1Z2RjRpMnpOU1JCNUExOHM1SFArRW1DM25wbmdlakx3Y2xHVHRjRnd1YXZDZXlpUkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzNzg3CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xNwpMWlZvNmdZMk1QWmZDREkreTdIR2hBaXpLdjN5QWs0UU9IRXlPeFUvVCtlZW94UEZueC9tT2s5NGJIMW1UdC9icUpvUllHZFVpSHQ1aWtNWU84U1ZDQT09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.17/Klarifai-Academy_0.1.17_x64-setup.exe"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2ZXbXhUeDBvRFdaYWszK3YzaWlUNEUxVWVyaEZwdm1JRzM3Q29oRVJlL0tEWGVZYjJBN2x5YWpONGI2OUhoRzVUcnI4Szd1QW9OTVpYUHNYTUIzUEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA5MzU3CWZpbGU6S2xhcmlmYWkgQWNhZGVteS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2CmRNT1hreSt1c2lpUW9GVk1SbFFUaWs5eC9DVUtvcnNoeEpvTlpRY1BTU3cxbWdDZXlXZkI0Y2RBU1p0RGkrVzRxWjNOMEYzemdLUVFMRDhmbFg0Q0R3PT0K",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.16/Klarifai-Academy_0.1.16_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1hBeTBwSnB6dFJtbGJvdFpLNVdsdTVlL3hpZFBzT0tqN2cvRUloaFYvSkVRcWQwanAxWi9QRU1ia1JiT0xqWUNGNTRYbjRHcXBkaVo1ck1GdEdoWXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzOTcwCWZpbGU6S2xhcmlmYWkgQWNhZGVteS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3CnRjRVFWdTNPdXNmOE0vTCtsdC9ZUzZNUTdzeG9UKzFlZW1JT1dKeUNMVEVOa2RrYStvS2ZvZWZ0Rm5JY2pabjlEczhieG8vaENGRll6YnR5SExrUERRPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.17/Klarifai-Academy_0.1.17_aarch64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2ZXbXhUeDBvRFdaYWszK3YzaWlUNEUxVWVyaEZwdm1JRzM3Q29oRVJlL0tEWGVZYjJBN2x5YWpONGI2OUhoRzVUcnI4Szd1QW9OTVpYUHNYTUIzUEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA5MzU3CWZpbGU6S2xhcmlmYWkgQWNhZGVteS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2CmRNT1hreSt1c2lpUW9GVk1SbFFUaWs5eC9DVUtvcnNoeEpvTlpRY1BTU3cxbWdDZXlXZkI0Y2RBU1p0RGkrVzRxWjNOMEYzemdLUVFMRDhmbFg0Q0R3PT0K",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.16/Klarifai-Academy_0.1.16_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1hBeTBwSnB6dFJtbGJvdFpLNVdsdTVlL3hpZFBzT0tqN2cvRUloaFYvSkVRcWQwanAxWi9QRU1ia1JiT0xqWUNGNTRYbjRHcXBkaVo1ck1GdEdoWXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzOTcwCWZpbGU6S2xhcmlmYWkgQWNhZGVteS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3CnRjRVFWdTNPdXNmOE0vTCtsdC9ZUzZNUTdzeG9UKzFlZW1JT1dKeUNMVEVOa2RrYStvS2ZvZWZ0Rm5JY2pabjlEczhieG8vaENGRll6YnR5SExrUERRPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.17/Klarifai-Academy_0.1.17_aarch64.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2RmakNDZ2VuZGFlUUVvK29yTEdWdHZWa2VJRXJLNGFMYThFOHBMcEwwYmtuNU5veXZqUzd5azhka2VpREhPdFBWZlJXaG5xYTNhODd1R0crOWZWRUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3NjE2CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMTZfYW1kNjQuZGViCXZlcnNpb246MC4xLjE2CmswL044VWdUWTRvUmlRcmNVV29Qak15cEV3RnRBL3pKRXRzSzd1TEpwWk5XTnYxZnpKejkxWUk4R2NmcGRkMW1VWWh1VnNkMGM3Y1NaZE9janlNU0JBPT0K",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.16/Klarifai-Academy_0.1.16_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1RJRjM4VXFFZFpUczYralA1bUtzcWxuUktORWVkNHlsK0dmaVlUWFhMU3U3cU9rZFFXeWhqUFlyMHBmVGw1blVSNmVocmY5alN6S3dieVd6c3JURkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzNTM2CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMTdfYW1kNjQuZGViCXZlcnNpb246MC4xLjE3Cm1JWldRem1pVEM1YzhlNUQ4cStFYi9wbXBCc1hoK0ZPYXU0Qy85VkRuOWxSVzZ2UXZPcjU5aHYzNm5NWWl6T0pXbVQzaVNnSUM2T25TQ2lkc1YvRERRPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.17/Klarifai-Academy_0.1.17_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1hJUmQrVm5kUVFHK3drWVdjYVZiWkJiU05JeTg4ajZNb0xZV09rckRkTVlsQkViZDFlc1NaTmVJNTFuK1VlQWpRQ0lING1WTkdkTFN1NzB6eUxmK3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3NjE3CWZpbGU6S2xhcmlmYWkgQWNhZGVteS0wLjEuMTYtMS54ODZfNjQucnBtCXZlcnNpb246MC4xLjE2CkRnVVh4ZktUTnhkVmNtZFkzOTdnMUlpMHQwR2dxSit6VVNtWHhocG16S2lyQ3J6eUN3eUdrQ0s3UG5Rb1RaaGdnWlpaQ1oxZW9zaDRQa0ZxNGNoQkN3PT0K",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.16/Klarifai-Academy-0.1.16-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1RaOGFUWUJqemNMbGdyOE9pUlJqTmhKWisyN2RkamJMQVBJZHRQRjRIdHh1ZklVUHVvQWZBMm9ISm5ac1NhZ2RjaGJHTnVFQ3NIeTZZUUpqVEY0elFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEzNTM3CWZpbGU6S2xhcmlmYWkgQWNhZGVteS0wLjEuMTctMS54ODZfNjQucnBtCXZlcnNpb246MC4xLjE3CmVPL3FTKzY3aTFDMUZzWDZSNDRJNDRvbVgzTjE1eSs1ZEEvcE0rS1RUdmg1L3RiNmZrTmxmMzEzUU54UVM5TG83WUo3ellhSSsyZW1pbzU2OURDTENBPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/tijn-bakker-v0.1.17/Klarifai-Academy-0.1.17-1.x86_64.rpm"
     }
   }
 }
