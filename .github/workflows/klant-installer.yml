@@ -336,6 +336,32 @@ jobs:
           msi="$(ls gg-app/src-tauri/target/release/bundle/msi/*.msi | head -n 1)"
           node gg-app/scripts/smoke-packaged-windows.mjs --artifact "$msi"
 
+      # The same gate on Linux and macOS (21 December 2026): the client's deb
+      # under a virtual display, and the app from the DMG as a user drags it
+      # out. A client with an access code starts on its public klant.json.
+      # Neither step sees a secret.
+      - name: Packaged app smoke (client deb launch)
+        if: matrix.os == 'linux'
+        shell: bash
+        env:
+          KLANT: ${{ matrix.klant }}
+          BUNDLE: ${{ matrix.bundle }}
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y xvfb xdotool
+          debs=("$BUNDLE"/deb/*.deb)
+          xvfb-run -a node gg-app/scripts/smoke-packaged-linux.mjs --klant "$KLANT" --artifact "${debs[0]}"
+
+      - name: Packaged app smoke (client app from the DMG)
+        if: matrix.os == 'macos'
+        shell: bash
+        env:
+          BUNDLE: ${{ matrix.bundle }}
+        run: |
+          set -euo pipefail
+          dmgs=("$BUNDLE"/dmg/*.dmg)
+          node gg-app/scripts/smoke-packaged-macos.mjs --artifact "${dmgs[0]}"
+
   # Only when every build of every client is green: one release, or none.
   uitlevering:
     name: latest.json · ${{ matrix.klant }}
