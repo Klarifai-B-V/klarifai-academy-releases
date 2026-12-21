@@ -1,29 +1,29 @@
 {
-  "version": "0.1.19",
+  "version": "0.1.22",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1p2cGF3aVZnbTgrOXk4cXlXZU9DaW5HMGg3eHpSSTJMck5Zc3FOb0FqV2RBZW1tOE5aWklZNUkwK3A1NnNIWldOS0hrLzlXYThrTUV4bnVhdVFCRFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NzQ5CWZpbGU6SGlnaGxpZmUgQ29hY2hfMC4xLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTkKNXZkUmZDZ3FOQ013bjhoRTRsdHByRjZidmhDeEVQc2J2R1JuQlJXNjhjd3phTlVSTTM5S1M3ZklHcVVxdXA2YVViM0FYa3ozT2FkVUNRVnZCSnRMRHc9PQo=",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.19/Highlife-Coach_0.1.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2RvQ09wMitaWmN2YmNjVG1MYkJ1WktQRC9Tc0U1Wm85SlZ0WVZiMjVHdndad0tsdlBSdkUwMERYUmFKTzVHTTNHd3JMRnJncE5POWVSVzNOdWF2N2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzOTg0CWZpbGU6SGlnaGxpZmUgQ29hY2hfMC4xLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMjIKdkRhMVhjUmFVcEhOSDNja0lDRGV0MnlDZTdnRFJjWm9FNUpTWUZyOURBWmdpb1kvdTFEUFVHZlpuNmFPcmd6VGt2T2xJckFidWhYYTRPam5kUHpNQlE9PQo=",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.22/Highlife-Coach_0.1.22_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1p2cGF3aVZnbTgrOXk4cXlXZU9DaW5HMGg3eHpSSTJMck5Zc3FOb0FqV2RBZW1tOE5aWklZNUkwK3A1NnNIWldOS0hrLzlXYThrTUV4bnVhdVFCRFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NzQ5CWZpbGU6SGlnaGxpZmUgQ29hY2hfMC4xLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTkKNXZkUmZDZ3FOQ013bjhoRTRsdHByRjZidmhDeEVQc2J2R1JuQlJXNjhjd3phTlVSTTM5S1M3ZklHcVVxdXA2YVViM0FYa3ozT2FkVUNRVnZCSnRMRHc9PQo=",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.19/Highlife-Coach_0.1.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2RvQ09wMitaWmN2YmNjVG1MYkJ1WktQRC9Tc0U1Wm85SlZ0WVZiMjVHdndad0tsdlBSdkUwMERYUmFKTzVHTTNHd3JMRnJncE5POWVSVzNOdWF2N2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzOTg0CWZpbGU6SGlnaGxpZmUgQ29hY2hfMC4xLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMjIKdkRhMVhjUmFVcEhOSDNja0lDRGV0MnlDZTdnRFJjWm9FNUpTWUZyOURBWmdpb1kvdTFEUFVHZlpuNmFPcmd6VGt2T2xJckFidWhYYTRPam5kUHpNQlE9PQo=",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.22/Highlife-Coach_0.1.22_x64-setup.exe"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1Y3SXpXRC90VExVVGhaMDlZMDc5Mlo4OG1HUGxRck5LSzBRd25SYjVNSXoxSmtSLytrOGwrZGVVZ3NCMmFvQk43alRHS2luSXJOZkNxQXN3SFR0R3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4ODc3CWZpbGU6SGlnaGxpZmUgQ29hY2guYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xOQpOWkhBNVFBT2dUakk0OEhRbVFyRDZDTzNubFBaUnNTbE43ZmRBNHVvSEhwTjNkWTVXQzJZQnJzTkFoaHRXRzZqM2VUM0J0UDhONlNkS1RLTzBNaTdEUT09Cg==",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.19/Highlife-Coach_0.1.19_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2ZaOTlOdkpwLzNFSFNMZ05QWFpvekYwRVpaQ25YMWlCRWgyeTNJZnprQVVpeDFDSFRMN1FNbGl6K0RLVitCRUc5M3pIRnE2TUpFMW04WHEwT0pHV1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzNzk5CWZpbGU6SGlnaGxpZmUgQ29hY2guYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yMgp1Y0lTbGxac1hQUGtxcm0vZkRjMWFWWTUxeGN0d0gzWHNFc2ZYT2VvblNVS0RaaDVUL3hHTXVKWkQ4MVZPc1lzQTNDc3pOMVhQbmI0VlFpQ09TTTBEUT09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.22/Highlife-Coach_0.1.22_aarch64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1Y3SXpXRC90VExVVGhaMDlZMDc5Mlo4OG1HUGxRck5LSzBRd25SYjVNSXoxSmtSLytrOGwrZGVVZ3NCMmFvQk43alRHS2luSXJOZkNxQXN3SFR0R3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4ODc3CWZpbGU6SGlnaGxpZmUgQ29hY2guYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xOQpOWkhBNVFBT2dUakk0OEhRbVFyRDZDTzNubFBaUnNTbE43ZmRBNHVvSEhwTjNkWTVXQzJZQnJzTkFoaHRXRzZqM2VUM0J0UDhONlNkS1RLTzBNaTdEUT09Cg==",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.19/Highlife-Coach_0.1.19_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2ZaOTlOdkpwLzNFSFNMZ05QWFpvekYwRVpaQ25YMWlCRWgyeTNJZnprQVVpeDFDSFRMN1FNbGl6K0RLVitCRUc5M3pIRnE2TUpFMW04WHEwT0pHV1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzNzk5CWZpbGU6SGlnaGxpZmUgQ29hY2guYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yMgp1Y0lTbGxac1hQUGtxcm0vZkRjMWFWWTUxeGN0d0gzWHNFc2ZYT2VvblNVS0RaaDVUL3hHTXVKWkQ4MVZPc1lzQTNDc3pOMVhQbmI0VlFpQ09TTTBEUT09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.22/Highlife-Coach_0.1.22_aarch64.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1NRQ2h2dW9LTHc3SUZoZkpibUo5OGtXK2dGN0tOWnFCalViTFB6SmNrdFp0MW00aWVZY293MHFjdFZ2UG1GQXZOeGhkMTdHcjR4and4WEVkZHJJMHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NTA4CWZpbGU6SGlnaGxpZmUgQ29hY2hfMC4xLjE5X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4xOQo5SGdaempXR3lZY2R6cnBPbEtGVEZOeDNvVzJKOTV4MW0vdzF4dm9ZNnQ3ZlRSRnhzZmc2UGNJZGRONUR3ZHc1NlpBOWhHV3JySGpHSzNwbDVaVHlCQT09Cg==",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.19/Highlife-Coach_0.1.19_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1hlUGhSb3JMS3pldUVLV2VNdnRZSXl5L2NGcXJwV0IveGdEWVdub2NsbitscjJQLzJrS0JiUmtURmlrS3dYbUM0RkVhaFIxdUxFUDdTUG5nVGlVTndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzNTYwCWZpbGU6SGlnaGxpZmUgQ29hY2hfMC4xLjIyX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4yMgo0NllxbUZVdkR2OHNnSytrM1B2WnNGdW1wbVI0WXErYVN1RHUzblFocXArSm9xL3pJNEN2WjlDQkpWY2FQd1pjNGpsc1h6N3hoVzJpQ0ZrU01hNDVEZz09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.22/Highlife-Coach_0.1.22_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1loSnU1REhSZnRLR2RPdHQxbll6aUJDNmQ4Vk1pdWNFdC9jdUNGODMvQTZsYjNYQUJEOXBlUmpaWVRHanpNL2l1c2c2T0NjSUVBMXIwYktPMVBscHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NTA5CWZpbGU6SGlnaGxpZmUgQ29hY2gtMC4xLjE5LTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMS4xOQptZjgyQi92M2RYVmxuUzg3bSszVlpzRk5nVVpPdlgrT3FJUjNzcG54S0lTbHBGNVJveXVKTk5QditVK0lYeXJLai9xUWNPVUllcmtRRnBQOHVWZTRCUT09Cg==",
-      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.19/Highlife-Coach-0.1.19-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2VkZS9KUUc3Y056K3BCTkpuTU50Nm10NWNOTzRVZEd4U2swMzlSQ2ZONzNxUXRyNmp4VHR3TUUzY3ZiQ3hscTkrYlUxcFJqYzhDamFRdTMzKzVwOWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzNTYwCWZpbGU6SGlnaGxpZmUgQ29hY2gtMC4xLjIyLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMS4yMgpYMEJGV04wUy9FNU5TSDZIVXB0WGsvM0NKaGY1OTdQeHpEblpmYm1ZeEZscG0ybitSS1BQRTFWOXBwQXl1SUs0UG51d2Z6WTFRaVIxa1Iva09BMW1DUT09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/highlife-v0.1.22/Highlife-Coach-0.1.22-1.x86_64.rpm"
     }
   }
 }
