@@ -1,0 +1,29 @@
+{
+  "version": "0.1.23",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2RDQWlncENGejc2WjhyNTkxOFFTMTEwL1A5ZEZiUFk1Tkx1ZTUxZlg4NFFxMXNyNnVrZTJLdzRyTGJwZlZmalozdHZVU1NtZWNTS25LR3crbGtyelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4Nzg5CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMwp4RU8vblhkQlJTVmk0MEJ1dncrekxkL3piMDFMenRKSU9vcit4VnlxRGlqdElrbkV3Mk1aSlk5TWRKaEN2NDVubTZSWS90cUNJaE9FczgxQ0UwR2hDdz09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/lei-v0.1.23/Klarifai-Academy_0.1.23_x64-setup.exe"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2RDQWlncENGejc2WjhyNTkxOFFTMTEwL1A5ZEZiUFk1Tkx1ZTUxZlg4NFFxMXNyNnVrZTJLdzRyTGJwZlZmalozdHZVU1NtZWNTS25LR3crbGtyelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4Nzg5CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMwp4RU8vblhkQlJTVmk0MEJ1dncrekxkL3piMDFMenRKSU9vcit4VnlxRGlqdElrbkV3Mk1aSlk5TWRKaEN2NDVubTZSWS90cUNJaE9FczgxQ0UwR2hDdz09Cg==",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/lei-v0.1.23/Klarifai-Academy_0.1.23_x64-setup.exe"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2JxdGxjOEM0Ylh4YTJGV2k5QkFmS2tBNnp5Y01QYWVaeU5JUmdvckxkOEJjeENOVTBTbHE0Z1V2QVVWaC84SlZQK0JZcEpuaDdGMS95M3c1Sm9XN1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMwODQyCWZpbGU6S2xhcmlmYWkgQWNhZGVteS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIzCkRCZkNzOXZKL3BsUWtRVy92RFVOcUtCOGIvb0FFcWxYcWVlTjZlLzdwRmJobU5WQitiTDRoZTVlOXFjMFp3bG43ZFVGbFAyQ3NVc1ErNGRuR3ZCZUJnPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/lei-v0.1.23/Klarifai-Academy_0.1.23_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM2JxdGxjOEM0Ylh4YTJGV2k5QkFmS2tBNnp5Y01QYWVaeU5JUmdvckxkOEJjeENOVTBTbHE0Z1V2QVVWaC84SlZQK0JZcEpuaDdGMS95M3c1Sm9XN1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMwODQyCWZpbGU6S2xhcmlmYWkgQWNhZGVteS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIzCkRCZkNzOXZKL3BsUWtRVy92RFVOcUtCOGIvb0FFcWxYcWVlTjZlLzdwRmJobU5WQitiTDRoZTVlOXFjMFp3bG43ZFVGbFAyQ3NVc1ErNGRuR3ZCZUJnPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/lei-v0.1.23/Klarifai-Academy_0.1.23_aarch64.app.tar.gz"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1dlcWFhTmkwa2FraFBWTFVGZkVWSUhuUlRLMTQrMnF3eG5FU1Z6ZEVNQ3pmMzc1eVRqc3RCbWt1VkRPUVNBeGJkMnhHOFBLdUU1eGJPZWsrdHhEVFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4NTA3CWZpbGU6S2xhcmlmYWkgQWNhZGVteV8wLjEuMjNfYW1kNjQuZGViCXZlcnNpb246MC4xLjIzClhMMEh6QWlkTWFlSkFRQ1hmeEg2KzRpS0JnVi8xb2ZCZ0grcWtVSkxBK2VLRmJkSW1ZWlR6K0lCQUpwbkhsYU94RzNXcHRFVkxIanFZRmhTbWRpRUNBPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/lei-v0.1.23/Klarifai-Academy_0.1.23_amd64.deb"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdWdtSGlZWU0zM1pVeStobmZpT1JsZitFVkVHNlpOZ0ZUVTAvU2FYUnROa01yYmVkMVEyUDBTenpocnZyemY4REt2QWpydDVvaWk4RjdLMk04UkxTNFlBaSt1TzRLNUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4NTA4CWZpbGU6S2xhcmlmYWkgQWNhZGVteS0wLjEuMjMtMS54ODZfNjQucnBtCXZlcnNpb246MC4xLjIzCmtLRXowNHQxZkFidmNTT2d3dms4dmR6WWl1V1IyaGJPTTExdkEvaE90ZUNGWTVRQW9lTmhMYmdIY3QxYmhLZGQweEhlT3NCSnltd3I5RnFrTXVlVEFRPT0K",
+      "url": "https://github.com/Klarifai-B-V/klarifai-academy-releases/releases/download/lei-v0.1.23/Klarifai-Academy-0.1.23-1.x86_64.rpm"
+    }
+  }
+}
